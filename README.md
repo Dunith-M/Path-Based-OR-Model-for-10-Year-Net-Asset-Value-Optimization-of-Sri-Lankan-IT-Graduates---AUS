@@ -36,4 +36,4 @@ The app shows 10-year yearly results, final NAV, scenario comparison, sensitivit
 
 ## Status
 
-Version 1 demo prototype.
+Version 1.
